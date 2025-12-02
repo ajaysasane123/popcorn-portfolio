@@ -1,0 +1,58 @@
+export const projects = [
+  {
+    id: 'portfolio',
+    title: 'Personal Portfolio',
+    description: 'A professional UI of Ecommerce Shopping Website',
+    image: '/images/project1.jpg',
+    details: 'This project showcases my skills, experience, and projects.',
+    tech: ['HTML', 'CSS', 'Javascript', 'Bootstrap'],
+  },
+  {
+    id: 'ecommerce',
+    title: 'Employee-Management-System',
+    description: 'A full-stack EMS System .',
+    image: '/images/project2.jpg',
+    details:
+      'Complete Authentication based real time Employee Management System .',
+    tech: [
+      'React.js',
+      'Node.js',
+      'Express.js',
+      'MYSQL',
+      'CSS',
+      'Bootstrap',
+      'JWT',
+      'MULTER',
+      'CORS',
+      'dotenv',
+      'Cookie-Parser',
+      'APIs',
+      'Router',
+    ],
+  },
+  {
+    id: 'dashboard',
+    title: 'Instagram Profile Clone',
+    description: 'This is an Instagram profile page clone ',
+    image: '/images/project3.jpg',
+    details:
+      ' this is an instagram profile page clone it shows the exact UI part .',
+    tech: ['HTML', 'CSS', 'Javascript', 'Bootstrap'],
+  },
+  {
+    id: 'blog',
+    title: 'Grocery Store',
+    description: 'Modern shopping grocery store website proper working .',
+    image: '/images/project4.jpg',
+    details: 'This is an purt UI based Grocery store website .',
+    tech: ['HTML', 'CSS', 'Javascript', 'Bootstrap', 'DOM'],
+  },
+  {
+    id: 'landing',
+    title: 'Nike Shoes store ',
+    description: 'Shoes store website with scrolling properties where we can choose shoes and order according to us.',
+    image: '/images/project5.jpg',
+    details: 'Optimized landing page using performance techniques.',
+    tech: ['HTML', 'CSS', 'Framer'],
+  },
+];
